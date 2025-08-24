@@ -1,0 +1,31 @@
+{
+  "name": "realtime-chat-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Real-Time Web Chat Application",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080 --open=/index.html",
+    "dev": "live-server --port=8080 --open=/index.html",
+    "build": "echo 'No build process needed for vanilla JS'",
+    "serve": "http-server -p 8080 -o"
+  },
+  "keywords": [
+    "chat",
+    "realtime",
+    "socket.io",
+    "vanilla-js",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
